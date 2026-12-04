@@ -2,7 +2,7 @@
 
 An interactive 5-page Power BI dashboard analysing **99K orders** from Olist, a Brazilian online marketplace (Jan 2017 – Aug 2018). It looks at sales, delivery performance, customer satisfaction and payments, and ends with business recommendations.
 
-![Overview](screenshots/01_overview.png)
+![Overview](01_overview.png)
 
 ---
 
@@ -39,11 +39,11 @@ Other numbers: **R$ 13.5M** revenue · **R$ 137** average order value · **4.1**
 | **Category Drill** | Drill-through page: right-click any category to see its own KPIs, trend and rating spread |
 
 <p float="left">
-  <img src="screenshots/02_delivery.png" width="49%" />
-  <img src="screenshots/03_customers_payments.png" width="49%" />
+  <img src="02_delivery.png" width="49%" /> 
+  <img src="03_customers_payments.png" width="49%" />
 </p>
 
-![Key Findings](screenshots/04_key_findings.png)
+![Key Findings](04_key_findings.png)
 
 ---
 
@@ -102,9 +102,9 @@ Revenue, Orders, AOV, Customers, Repeat Customers, Repeat Rate, On-Time %, Avg D
 
 | File | Description |
 |---|---|
-| `Olist_Dashboard.pbix` | Power BI report (open with Power BI Desktop, free, Windows) |
+| `Olist_Dashboard.pbix` | Power BI report, too large for GitHub: [download from Google Drive](https://drive.google.com/file/d/1rfJ7aSPR9VPBXxvMzjEvpbC3UIlOhiXx/view?usp=sharing) — click the ⬇ download icon, then open in Power BI Desktop |
 | `Olist_Dashboard.pdf` | Static PDF of the main 4 pages (the drill-through page only works in the .pbix) |
-| `screenshots/` | Page images |
+| `01–04_*.png` | Page screenshots |
 
 ## Data source
 
