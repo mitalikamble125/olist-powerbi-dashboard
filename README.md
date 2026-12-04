@@ -116,5 +116,6 @@ Power BI Desktop · Power Query (M) · DAX · Excel
 
 ---
 
-**Kashish Kamble** · MS Business Analytics, Brandeis International Business School
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+**Mitali Kamble** · BBA in Data Science and Analytics, Jain University
+
+[LinkedIn](https://www.linkedin.com/in/mitali-kamble125)
